@@ -46,11 +46,6 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=adii0018&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=22c55e&line=22c55e&point=ffffff&area=true" width="95%" alt="Activity graph"/>
 
-<h3>🏆 Trophies</h3>
-
-<img src="https://github-profile-trophy.vercel.app/?username=adii0018&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" width="95%" alt="GitHub trophies"/>
-
-</div>
 
 ---
 
