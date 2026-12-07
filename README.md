@@ -21,7 +21,7 @@
 
 
 
-## 🛠️ Tech Stack
+## 🌿 Tech Stack
 
 <div align="center">
   <img src="./assets/tech-stack.svg" alt="Tech stack: Python, NumPy, Pandas, Matplotlib, Seaborn, Pygame, TensorFlow, PyTorch, scikit-learn, JavaScript, Django, React, Tailwind CSS, MongoDB, SQL, Google Cloud, AWS, Azure, Linux, C++, Git, Docker" width="100%"/>
