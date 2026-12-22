@@ -7,7 +7,7 @@
 ## 🌿 About Me
 
 <div align="center">
-  <img src="./assets/about-me.svg" alt="About Aditya Singh Rajput: Python, ML and AI developer from India, building Alice AI, learning LLMs, Deep Learning and Machine Learning, looking for collaborations on Google Cloud skills" width="100%"/>
+  <img src="./assets/about.svg" width="90%" alt="About Aditya Singh Rajput" />
 </div>
 
 
