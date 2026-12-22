@@ -2,12 +2,8 @@
   <img src="./assets/header.png" alt="Aditya Singh Rajput - AI/ML Engineer" width="100%"/>
 </div>
 
----
-
-## 🌿 About Me
-
 <div align="center">
-  <img src="./assets/about.svg" width="90%" alt="About Aditya Singh Rajput" />
+  <img src="./assets/about.svg" width="100%" alt="About Aditya Singh Rajput" />
 </div>
 
 
