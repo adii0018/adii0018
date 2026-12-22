@@ -1,15 +1,6 @@
 <div align="center">
-    
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Aditya%20Singh%20Rajput&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Python%20%7C%20ML%20%7C%20AI%20Developer%20from%20India%20🇮🇳&descAlignY=55&descSize=18"/>
-
+  <img src="./assets/header.png" alt="Aditya Singh Rajput - AI/ML Engineer" width="100%"/>
 </div>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22C55E&center=true&vCenter=true&random=false&width=600&lines=Building+Alice+AI+%F0%9F%8D%83;Python+%26+ML+Developer;Deep+Learning+Enthusiast;Open+Source+Contributor)](https://git.io/typing-svg)
-
-</div>
-
 
 ---
 
@@ -46,6 +37,7 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=adii0018&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=22c55e&line=22c55e&point=ffffff&area=true" width="95%" alt="Activity graph"/>
 
+</div>
 
 ---
 
@@ -64,12 +56,9 @@
 
 <br/><br/>
 
-
 </div>
 
 ---
-
-
 
 <div align="center">
 
